@@ -1,6 +1,6 @@
-KDIR = $(HOME)/bbb-workspace/kernel/bb-kernel/KERNEL
-ARCH = arm
-CROSS_COMPILE = arm-linux-gnueabi-
+KDIR = $(HOME)/opi-workspace/kernel/KERNEL
+ARCH = arm64
+CROSS_COMPILE = aarch64-linux-gnu-
 
 MODULE_NAME = lab02_hello
 
